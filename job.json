@@ -1,0 +1,8 @@
+{
+  "tasks": [
+    {"name": "task-1", "command": "echo 1", "requires": []},
+    {"name": "task-2", "command": "echo 2", "requires": ["task-3"]},
+    {"name": "task-3", "command": "echo 3", "requires": ["task-1"]},
+    {"name": "task-4", "command": "echo 4", "requires": []}
+  ]
+}
